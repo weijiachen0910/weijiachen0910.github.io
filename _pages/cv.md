@@ -19,7 +19,7 @@ Advisor: Anqi Zhang
 
 Traces changes in the syntax and meaning of *zai* and *zhe* using historical data and formal syntactic and semantic analysis.
 
-**Selected graduate coursework:** *Linguistic Typology and East Asian Languages Studies*; *A Monographic Study on the History of Chinese Language*
+**Core courses:** *Linguistic Typology and East Asian Languages Studies*; *A Monographic Study on the History of Chinese Language*; *Sanskrit I*
 
 ### B.A. in Chinese Language and Literature
 
@@ -29,23 +29,35 @@ Advisor: Anqi Zhang
 
 **Thesis:** *Wh-in-situ and Related Issues in Archaic Chinese Interrogatives*
 
-**Selected undergraduate coursework:** *An Introduction to Linguistics*; *An Introduction to Syntax*; *Chinese Paleography (Advanced Class)*; *Guide to the Excavated Texts (Intermediate Class)*
+**Core courses:** *An Introduction to Linguistics*; *An Introduction to Syntax*; *Chinese Paleography (Advanced Class)*; *Guide to the Excavated Texts (Intermediate Class)*
+
+## Research Interests
+
+Formal semantics; syntax–semantics interface; formal syntax; historical linguistics; Chinese linguistics
 
 ## Additional Training
 
 ### Advanced Semantics
 
 Nanjing University · Spring 2025 and Spring 2026<br>
-Non-credit doctoral seminar
+Doctoral seminar (audited, non-credit)<br>
+**Course content:** Introductory semantics and readings on nominal semantics
+
+### Computational Social Science
+
+Nanjing University · Spring 2025<br>
+Undergraduate course (audited, non-credit)<br>
+**Course content:** Basic data processing in Python
 
 ### Summer School in Languages and Linguistics
 
 Leiden University · Online participant · July 2024<br>
 **Courses:** *Late Archaic and Early Middle Chinese Syntax*; *Tense, finiteness and chains of incompleteness*
 
-## Research Interests
+### Topics in Event Semantics
 
-Formal syntax; syntax–semantics interface; event semantics; historical linguistics; Chinese linguistics
+Nanjing University · Recorded lectures (self-study)<br>
+**Course content:** Classic readings in event semantics
 
 ## Publications
 
@@ -53,7 +65,7 @@ Formal syntax; syntax–semantics interface; event semantics; historical linguis
 
 ## Manuscripts
 
-Zhang, Anqi & **Weijia Chen**. “Pragmaticalization, pragmatic fission, and the emergence of evaluative completive *hao* in Chinese.” *Zeitschrift für Sprachwissenschaft*. Accepted by the guest editors for a special issue; final journal approval pending.
+Zhang, Anqi & **Weijia Chen**. “Pragmaticalization, pragmatic fission, and the emergence of evaluative completive *hao* in Chinese.” Under review at *Zeitschrift für Sprachwissenschaft*.
 
 *Contributions:* Collected and organized historical Chinese examples from corpora and published studies; drew preliminary conclusions from these examples; wrote the first draft of Section 4, “Historical stages of -*hao*.”
 
@@ -76,6 +88,11 @@ Nanjing University · September 2026–present
 
 Help grade assignments, answer student questions, and facilitate small-group discussions.
 
+**Teaching Assistant, The Beauty of Chinese Characters**<br>
+Nanjing University · March–June 2026; October–December 2024
+
+Handled attendance and announcements; contributed course-related posts and helped compile written course materials from the lectures.
+
 ## Awards
 
 - Academic Scholarship (Second Class), Nanjing University — 2025
@@ -85,4 +102,4 @@ Help grade assignments, answer student questions, and facilitate small-group dis
 
 ## Languages
 
-Mandarin Chinese (native); English (IELTS Academic 7.5); Classical Chinese (research reading); German (basic reading and listening)
+Mandarin Chinese (native); English (IELTS Academic 7.5); Classical Chinese (research reading); German (basic); Japanese (basic)

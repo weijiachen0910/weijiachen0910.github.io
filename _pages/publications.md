@@ -7,7 +7,7 @@ author_profile: true
 
 ## Manuscripts
 
-Zhang, Anqi & **Weijia Chen**. “Pragmaticalization, pragmatic fission, and the emergence of evaluative completive *hao* in Chinese.” *Zeitschrift für Sprachwissenschaft*. Accepted by the guest editors for a special issue; final journal approval pending.
+Zhang, Anqi & **Weijia Chen**. “Pragmaticalization, pragmatic fission, and the emergence of evaluative completive *hao* in Chinese.” Under review at *Zeitschrift für Sprachwissenschaft*.
 
 **Chen, Weijia** & Anqi Zhang. “A′-movement and the Internal Structure of *Yu* PPs in Archaic Chinese.” Manuscript in preparation.
 

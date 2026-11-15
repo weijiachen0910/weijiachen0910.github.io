@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an M.A. student in Chinese Language and Literature (Linguistics and Applied Linguistics) at Nanjing University. My research interests include formal syntax, the syntax–semantics interface, event semantics, historical linguistics, and Chinese linguistics.
+I am an M.A. student in Chinese Language and Literature (Linguistics and Applied Linguistics) at Nanjing University. My research interests include formal semantics, the syntax–semantics interface, formal syntax, historical linguistics, and Chinese linguistics.
 
 ## Education
 
