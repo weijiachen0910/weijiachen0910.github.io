@@ -7,7 +7,7 @@ author_profile: true
 
 ## 从上古汉语介词的疑问代词宾语移动现象看介词“于”的性质
 
-**Chen, Weijia** & Anqi Zhang. June 2026. “The Nature of *Yu* in Archaic Chinese: Evidence from *Wh*-Movement in Prepositional Phrases.” The 32nd Annual Conference of the International Association of Chinese Linguistics (IACL-32), Guangdong University of Foreign Studies, Guangzhou, China.
+**Chen, Weijia** & Anqi Zhang. June 2026. “The Nature of *Yu* in Archaic Chinese: Evidence from *Wh*-Movement in Prepositional Phrases.” The 32nd Annual Conference of the International Association of Chinese Linguistics (IACL-32), Guangdong University of Foreign Studies, Guangzhou, China. Presented by Weijia Chen.
 
 <details class="talk-abstract" markdown="1">
 <summary>Abstract</summary>
