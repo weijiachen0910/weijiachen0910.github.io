@@ -58,7 +58,7 @@ Nanjing University · Recorded lectures (self-study)
 
 ## Manuscripts
 
-Zhang, Anqi & **Weijia Chen**. “Pragmaticalization, pragmatic fission, and the emergence of evaluative completive *hao* in Chinese.” Under review at *Zeitschrift für Sprachwissenschaft*.
+Zhang, Anqi & **Weijia Chen**. “Pragmaticalization, pragmatic fission, and the emergence of evaluative completive *hao* in Chinese.” Manuscript in preparation.
 
 *Contributions:* Collected and analyzed historical Chinese examples from corpora and published studies; wrote the first draft of Section 4, “Historical stages of -*hao*.”
 
