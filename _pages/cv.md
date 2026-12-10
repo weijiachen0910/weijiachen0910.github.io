@@ -17,8 +17,6 @@ Advisor: Anqi Zhang
 
 **M.A. thesis (in progress):** “The Diachronic Development and Grammaticalization of *zai* and *zhe* in Chinese.”
 
-Traces changes in the syntax and meaning of *zai* and *zhe* using historical data and formal syntactic and semantic analysis.
-
 **Core courses:** *Linguistic Typology and East Asian Languages Studies*; *A Monographic Study on the History of Chinese Language*; *Sanskrit I*
 
 ### B.A. in Chinese Language and Literature
@@ -33,7 +31,7 @@ Advisor: Anqi Zhang
 
 ## Research Interests
 
-Formal semantics; syntax–semantics interface; formal syntax; historical linguistics; Chinese linguistics
+Semantics; syntax–semantics interface; syntax; historical linguistics; Chinese linguistics
 
 ## Additional Training
 
@@ -62,7 +60,7 @@ Zhang, Anqi & **Weijia Chen**. “Pragmaticalization, pragmatic fission, and the
 
 *Contributions:* Collected and analyzed historical Chinese examples from corpora and published studies; wrote the first draft of Section 4, “Historical stages of -*hao*.”
 
-**Chen, Weijia** & Anqi Zhang. “A′-movement and the Internal Structure of *Yu* PPs in Archaic Chinese.” Manuscript in preparation.
+**Chen, Weijia** & Anqi Zhang. “A′-movement and the Internal Structure of *Yu* PPs in Archaic Chinese.” Manuscript submitted for publication.
 
 ## Presentations
 
@@ -82,11 +80,11 @@ Help grade assignments, answer student questions, and facilitate small-group dis
 **Teaching Assistant, The Beauty of Chinese Characters**<br>
 Nanjing University · March–June 2026; October–December 2024
 
-Supported course administration, livestreaming, and recording; contributed course posts and helped compile written materials from lectures.
+Supported course administration, livestreaming, and recording. Contributed course posts and co-compiled lecture materials.
 
 ## Awards
 
-- Academic Scholarship (Second Class), Nanjing University — 2025
+- Academic Scholarship (Second Class), Nanjing University — 2025, 2026
 - Academic Scholarship (First Class), Nanjing University — 2024
 - Special Scholarship for Fundamental Disciplines (Second Class), Nanjing University — 2022, 2023
 - People’s Scholarship (Second Class), Nanjing University — 2021
@@ -95,6 +93,6 @@ Supported course administration, livestreaming, and recording; contributed cours
 
 Mandarin Chinese (native); English (proficient); Classical Chinese (research reading); German (basic); Japanese (basic)
 
-## Technical Skills
+## Skills
 
-Python (basic data processing)
+Python (basic data processing) and LaTeX (basic)
